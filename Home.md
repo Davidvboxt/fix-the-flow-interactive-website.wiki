@@ -1,6 +1,6 @@
 # Usertest
 
-we hebben usertests gedaan op onze website om te kijken of onze website wel duidelijk waren voor de gebruiker. Uit mijn usertesten kwamen de volgende bevindingen:
+We hebben usertests gedaan op onze website om te kijken of onze website wel duidelijk waren voor de gebruiker. Uit mijn usertesten kwamen de volgende bevindingen:
 
 1. **De positie van de activiteiten naar de reservering plaatsen**
 
